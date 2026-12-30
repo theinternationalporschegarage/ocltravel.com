@@ -1,0 +1,30 @@
+{
+  "name": "OCL Travel",
+  "short_name": "OCL Travel",
+  "description": "Boutique, exploration and river cruising with Peter & Maria Hardman \u2014 Ocean Crown & Latitudes Travel LLC.",
+  "id": "/app/",
+  "start_url": "/app/",
+  "scope": "/app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a2239",
+  "theme_color": "#0a2239",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/app/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/app/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": [
+    "travel"
+  ]
+}
